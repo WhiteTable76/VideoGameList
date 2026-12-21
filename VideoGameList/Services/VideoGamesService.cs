@@ -25,9 +25,10 @@ namespace VideoGameList.Services
         public async Task<List<VideoGame>> GetAllVideoGamesAsync()
         => await Task.FromResult(VideoGames);
 
-        public Task<VideoGame> GetVideoGameByIdAsync(int id)
+        public async Task<VideoGame?> GetVideoGameByIdAsync(int id)
         {
-            throw new NotImplementedException();
+            var result = VideoGames.FirstOrDefault(v => v.Id == id);
+            return await Task.FromResult(result);
         }
 
         public Task<bool> UpdateVideoGameAsync(int id, VideoGame videogame)
