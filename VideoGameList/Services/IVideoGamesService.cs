@@ -2,7 +2,7 @@
 
 namespace VideoGameList.Services;
 
-public interface IVideoGamesService
+public interface IVideoGameService
 {
     Task<List<VideoGame>> GetAllVideoGamesAsync();
     Task<VideoGame?> GetVideoGameByIdAsync(int id);

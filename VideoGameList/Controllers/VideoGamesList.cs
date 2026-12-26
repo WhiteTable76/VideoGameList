@@ -7,7 +7,7 @@ namespace VideoGameList.Controllers
 {
     [Route("api/[controller]")]
     [ApiController]
-    public class VideoGamesListController(IVideoGamesService service) : ControllerBase
+    public class VideoGamesListController(IVideoGameService service) : ControllerBase
     {
 
         [HttpGet]

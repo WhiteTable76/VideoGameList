@@ -6,5 +6,5 @@ namespace VideoGameList.Data;
 
 public class AppDbContext(DbContextOptions<AppDbContext> options) : DbContext(options)
 {
-    public DbSet<VideoGame> VideoGAmes => Set<VideoGame>(); 
+    public DbSet<VideoGame> VideoGames => Set<VideoGame>(); 
 }
